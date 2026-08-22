@@ -203,7 +203,7 @@ st.markdown("#### 🗂️ Sections")
 _ALL_NAV = [
     ("🧒", "Kids",            "pages/1_🧒_Kids.py",            "kids",      "School, activities & planning for son and daughter"),
     ("🛡️", "Insurance",       "pages/2_🛡️_Insurance.py",       "insurance", "Policies, premiums, renewals & smart shopping"),
-    ("💳", "CC & Points",     "pages/3_💳_CC_Points.py",       "cc_points", "Maximize rewards, lounge access & offers"),
+    ("💳", "CC & Points",     "pages/3_💳_Credit_Cards.py",    "cc_points", "Maximize rewards, lounge access & offers"),
     ("✈️", "Travel",          "pages/4_✈️_Travel.py",          "travel",    "Best deals on flights, hotels & points travel"),
     ("📅", "Calendar",        "pages/5_📅_Calendar.py",        "calendar",  "All reminders, events & school calendars"),
     ("📊", "Account Tracker", "pages/6_📊_Account_Tracker.py", "accounts",  "Equities, home, auto & expenses dashboard"),

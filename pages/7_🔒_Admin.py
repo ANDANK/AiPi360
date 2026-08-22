@@ -330,7 +330,7 @@ with tab_help:
     # CC & POINTS
     # ─────────────────────────────────────────────────────────────────────────
     with st.expander("💳  CC & Points", expanded=False):
-        _page_header("💳", "CC & Points", "pages/3_💳_CC_Points.py", ["Admin", "User"], "Live")
+        _page_header("💳", "CC & Points", "pages/3_💳_Credit_Cards.py", ["Admin", "User"], "Live")
         st.markdown("**Purpose:** Maximize credit card rewards — points, offers, lounge access.")
         st.markdown("**Sub-pages (tabs):**")
         _feature_row("💳 Card List",        "All active cards with limits and reward categories")

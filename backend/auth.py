@@ -51,7 +51,7 @@ _NAV_HIDE_ALL = (
 _PAGE_HREF = {
     "kids":         "Kids",
     "insurance":    "Insurance",
-    "cc_points":    "CC_Points",
+    "cc_points":    "Credit_Cards",
     "travel":       "Travel",
     "calendar":     "Calendar",
     "accounts":     "Account_Tracker",
